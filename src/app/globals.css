@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+@theme {
+  --color-night: #080b12;
+  --color-forest: #10251b;
+  --color-leaf: #4d7951;
+  --color-petal: #f3a6b7;
+  --color-petal-light: #f9d4dd;
+  --color-gold: #f5d99a;
+  --font-serif: var(--font-cormorant), "Times New Roman", serif;
+}
+
+html,
+body {
+  height: 100%;
+  margin: 0;
+  overflow: hidden;
+  /* Canvas yüklenmeden önce de ekran asla bembeyaz/bozuk görünmez */
+  background: radial-gradient(ellipse at 50% 60%, #10251b 0%, #080b12 70%);
+  color: #f9d4dd;
+  overscroll-behavior: none;
+  -webkit-tap-highlight-color: transparent;
+}
